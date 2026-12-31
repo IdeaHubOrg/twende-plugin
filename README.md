@@ -34,3 +34,7 @@ You only hear from it in sessions where you opened the game, and once each time.
 ## What it does on your computer
 
 It opens one web page, and keeps the time you opened it in the plugin's own folder. It reads nothing from your project and sends nothing anywhere. The three short files in [`plugins/twende`](plugins/twende) that do this are easy to check: `hooks/hooks.json`, `scripts/open-game.sh` and `scripts/tell-player.sh`.
+
+## Licence
+
+[MIT](LICENSE), for this plugin. The game it opens is a separate project and is not covered.
