@@ -1,0 +1,9 @@
+{
+  "name": "twende",
+  "displayName": "Twende",
+  "version": "1.0.0",
+  "description": "Race from Cape Town to Cairo while Claude works. Opens the game in your browser, and tells you when Claude is done.",
+  "author": { "name": "Brian Ogutu" },
+  "homepage": "https://twende.viralpix.app",
+  "keywords": ["game", "racing", "fun", "notification"]
+}

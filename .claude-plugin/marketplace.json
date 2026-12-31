@@ -1,0 +1,12 @@
+{
+  "name": "twende",
+  "description": "Race from Cape Town to Cairo while Claude works",
+  "owner": { "name": "Brian Ogutu" },
+  "plugins": [
+    {
+      "name": "twende",
+      "source": "./plugins/twende",
+      "description": "Opens the Twende racing game, and tells you when Claude is done"
+    }
+  ]
+}
